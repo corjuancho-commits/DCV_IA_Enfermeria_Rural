@@ -1,6 +1,4 @@
-# Estatuto epistemológico del conocimiento producido
-
-## Concepción de conocimiento en el proyecto
+# Concepción de conocimiento en el proyecto
 
  En este proyecto, el conocimiento no se concibe como un cuerpo fijo, estable ni acumulativo de contenidos que se transmiten de manera lineal del docente al estudiante. Se entiende, por el contrario, como un proceso dinámico, situado y contingente, que se construye, transforma y reorganiza en el tiempo a partir de la experiencia, del contexto, de los métodos de mediación y de la significación que los sujetos atribuyen a aquello que aprenden. El conocimiento no se produce al margen de las condiciones materiales, pedagógicas y tecnológicas en las que emerge, ni puede desligarse de los fines profesionales para los cuales es movilizado. 
  
