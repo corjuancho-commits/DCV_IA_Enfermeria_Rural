@@ -1,0 +1,2 @@
+# Función de esta arquitectura en el proyecto 
+Esta arquitectura base cumple una doble función: Define el modelo con suficiente precisión conceptual para garantía de su coherencia académica y alineación con el propósito del proyecto. Sirve como andamiaje directo para la construcción del protocolo de aplicabilidad, donde se traducirá en pasos operativos, criterios de adaptación y orientaciones prácticas para otros docentes.

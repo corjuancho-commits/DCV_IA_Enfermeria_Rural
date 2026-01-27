@@ -1,0 +1,2 @@
+# 8. Diferenciación entre aprendizaje, evaluación y producción de conocimiento 
+Finalmente, el modelo establece una distinción clara entre: el aprendizaje del estudiante, la evaluación formativa de ese aprendizaje, y la producción de conocimiento académico derivada de la sistematización de la práctica. El método no confunde coherencia pedagógica con eficacia clínica, ni aprendizaje con impacto profesional inmediato. Esta diferenciación protege al proyecto de afirmaciones indebidas y sostiene su legitimidad científica
