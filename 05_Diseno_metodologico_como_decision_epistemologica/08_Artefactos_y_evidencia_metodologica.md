@@ -1,0 +1,3 @@
+# Producción de artefactos y evidencia metodológica 
+El proceso formativo culmina en la producción de artefactos cognitivos estructurados —mapas conceptuales, fichas, documentos integradores, simulaciones mentales guiadas— que funcionan simultáneamente como herramientas de aprendizaje y como evidencia del recorrido metodológico. 
+Estos artefactos no se analizan como expresiones individuales de competencia, sino como manifestaciones del funcionamiento del dispositivo pedagógico. La diversidad de formas de representación se interpreta como evidencia de múltiples vías legítimas de acceso al mismo núcleo conceptual, siempre que se mantenga la coherencia con los criterios profesionales establecidos.
