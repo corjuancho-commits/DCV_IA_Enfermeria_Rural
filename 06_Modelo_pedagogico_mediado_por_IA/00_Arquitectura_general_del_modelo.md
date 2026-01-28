@@ -1,3 +1,6 @@
-# Arquitectura base del modelo pedagógico–metodológico 
+## Modelo pedagógico mediado por IA
+
+## Arquitectura base del modelo pedagógico–metodológico 
+
 El modelo propuesto en el proyecto “Uso pedagógico de la inteligencia artificial en la formación técnica en auxiliar de enfermería en contextos rurales” se concibe como un dispositivo pedagógico estructurado, diseñado para operar en contextos de formación técnica en salud caracterizados por trayectorias educativas heterogéneas, limitaciones institucionales y ausencia frecuente de marcos pedagógicos explícitos. Su arquitectura no se define por herramientas específicas ni por tecnologías particulares, sino por la organización intencional de la mediación pedagógica, en la cual la inteligencia artificial actúa como mediador cognitivo bajo control docente. 
 El modelo no pretende estandarizar el aprendizaje ni homogeneizar los procesos formativos. Por el contrario, se fundamenta en la idea de que el aprendizaje adulto es inherentemente situado, no lineal y dependiente de la experiencia previa, y que la función del diseño pedagógico es crear condiciones mínimas de acceso cognitivo equitativo, sin anular la diversidad de trayectorias ni sustituir la responsabilidad profesional del docente.

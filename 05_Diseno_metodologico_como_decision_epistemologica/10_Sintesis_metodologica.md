@@ -1,3 +1,3 @@
-# Síntesis metodológica 
+## Síntesis metodológica 
 En conjunto, el método configura un modelo de diseño pedagógico mediado por inteligencia artificial, caracterizado por: control docente del marco, mediación algorítmica guiada, aceptación consciente de la incertidumbre, integración de la falla como insumo, y anclaje permanente en estándares del campo de la salud. 
 Este enfoque permite avanzar hacia una formación técnica reflexiva, segura y éticamente responsable, sin ocultar los riesgos ni sobredimensionar el control sobre sistemas algorítmicos complejos.

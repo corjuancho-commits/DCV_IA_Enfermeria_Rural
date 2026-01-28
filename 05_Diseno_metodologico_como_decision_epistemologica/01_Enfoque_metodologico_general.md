@@ -1,4 +1,6 @@
-# Enfoque metodológico general 
+# Diseno metodológico como decisión epistemológica
+
+## Enfoque metodológico general 
 
 El presente proyecto adopta un enfoque cualitativo de carácter reconstructivo y reflexivo, orientado a la sistematización crítica de una experiencia pedagógica mediada por inteligencia artificial en la formación técnica en auxiliar de enfermería en contextos rurales. El método no se concibe como un diseño experimental ni cuasi-experimental, ni persigue la medición directa de resultados de aprendizaje en términos cuantitativos o clínicos. Su propósito central es reconstruir, describir y analizar la arquitectura metodológica emergente que se configura a partir de decisiones docentes situadas, mediaciones algorítmicas y producciones formativas, con el fin de derivar un modelo pedagógico replicable en contextos análogos. 
 La unidad de análisis del estudio no es el estudiante individual ni su desempeño clínico, sino el proceso pedagógico mediado, entendido como una secuencia de decisiones, artefactos, reglas de interacción y ajustes iterativos que estructuran el aprendizaje. En consecuencia, el método se orienta al análisis del diseño, la implementación y la evolución del dispositivo pedagógico, más que a la evaluación de la eficacia individual del aprendizaje.

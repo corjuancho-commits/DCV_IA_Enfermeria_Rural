@@ -1,3 +1,3 @@
-# Posicionamiento del investigador y reflexividad metodológica 
+## Posicionamiento del investigador y reflexividad metodológica 
 El método reconoce explícitamente la doble condición del investigador como docente y analista del proceso. Esta posición situada implica riesgos de sesgo y validación endogámica, que no se eliminan, pero se gestionan mediante explicitación, autolimitación y contraste con marcos externos. 
 La reconstrucción metodológica no se presenta como neutral ni universal, sino como una descripción situada, consciente de sus condiciones de producción, de sus límites y de su carácter transferible bajo adaptación reflexiva.

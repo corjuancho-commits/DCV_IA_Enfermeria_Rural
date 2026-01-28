@@ -1,4 +1,4 @@
-# Diseño del estudio y fases metodológicas 
+## Diseño del estudio y fases metodológicas 
 
 El estudio se organiza en tres fases claramente diferenciadas, cuya delimitación es central para la legitimidad ética y metodológica del proyecto. 
 La primera fase corresponde a una práctica pedagógica ordinaria, desarrollada sin intención investigativa explícita, orientada a resolver necesidades formativas concretas en módulos técnicos de enfermería. Durante esta fase se utilizan herramientas de inteligencia artificial como mediadores pedagógicos, se diseñan actividades, se ajustan consignas y se producen artefactos de aprendizaje, sin que estas acciones sean consideradas datos de investigación. 

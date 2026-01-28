@@ -1,4 +1,4 @@
-# Inclusión explícita de la falla, la resistencia y el desvío 
+## Inclusión explícita de la falla, la resistencia y el desvío 
 A diferencia de una sistematización orientada exclusivamente a flujos exitosos, el método incorpora explícitamente la falla como evidencia metodológica. Se consideran parte del análisis: 
 - prompts descartados o rediseñados, 
 - respuestas de la IA consideradas inadecuadas, 

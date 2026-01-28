@@ -1,4 +1,6 @@
-# Propósito del protocolo y alcance de aplicación
+# Protocolo de aplicación del modelo.
+
+## Propósito del protocolo y alcance de aplicación
 El presente protocolo tiene como finalidad permitir que docentes de formación técnica en salud puedan aplicar el modelo pedagógico mediado por inteligencia artificial de manera coherente, ética y técnicamente segura, incluso en ausencia de formación pedagógica formal. Su función no es enseñar teoría pedagógica al docente, sino encarnar los principios pedagógicos del modelo en el propio funcionamiento del sistema, principalmente a través de la mediación algorítmica de la inteligencia artificial y de reglas explícitas de diseño y control del proceso.
 El protocolo está diseñado para ser adaptable a contextos institucionales, disciplinares y territoriales diversos, sin que dicha adaptabilidad comprometa el núcleo estructural del modelo. En este sentido, no se presenta como una receta cerrada ni como un manual prescriptivo, sino como un dispositivo gobernado que orienta la toma de decisiones docentes dentro de márgenes claramente definidos.
 Antes de iniciar cualquier implementación, el docente debe verificar la existencia de condiciones mínimas de aplicabilidad, ya que el modelo no está diseñado para operar en ausencia de ellas. La aplicación del modelo sin estas condiciones, o su adaptación sin criterios explícitos, comprometería su coherencia pedagógica y su seguridad técnica.

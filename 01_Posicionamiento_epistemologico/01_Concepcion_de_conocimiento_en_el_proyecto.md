@@ -1,4 +1,6 @@
-# Concepción de conocimiento en el proyecto
+# Posicionamiento epistemológico
+
+## Concepción de conocimiento en el proyecto
 
  En este proyecto, el conocimiento no se concibe como un cuerpo fijo, estable ni acumulativo de contenidos que se transmiten de manera lineal del docente al estudiante. Se entiende, por el contrario, como un proceso dinámico, situado y contingente, que se construye, transforma y reorganiza en el tiempo a partir de la experiencia, del contexto, de los métodos de mediación y de la significación que los sujetos atribuyen a aquello que aprenden. El conocimiento no se produce al margen de las condiciones materiales, pedagógicas y tecnológicas en las que emerge, ni puede desligarse de los fines profesionales para los cuales es movilizado. 
  Desde el punto de vista de la formación técnica para el trabajo en el campo de la salud, esta concepción dinámica del conocimiento no implica relativismo ni indeterminación. Por el contrario, se articula con la existencia de parámetros mínimos de dominio definidos por el campo profesional, cuya función es garantizar la seguridad, la precisión técnica y la responsabilidad ética en el desempeño. Estos umbrales no son negociables ni resignificables libremente, ya que responden a estándares normativos, clínicos y de seguridad del paciente que trascienden la experiencia individual del estudiante y del docente. La construcción de sentido, en este marco, es legítima solo en la medida en que no compromete dichos estándares. 

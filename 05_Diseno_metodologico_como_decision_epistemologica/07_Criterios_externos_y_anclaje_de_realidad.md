@@ -1,4 +1,4 @@
-# Criterios externos de contraste y anclaje de realidad 
+## Criterios externos de contraste y anclaje de realidad 
 Aunque el método no evalúa resultados clínicos ni desempeños técnicos finales, no se valida únicamente por su coherencia interna. El proceso pedagógico se contrasta de manera constante con criterios externos no negociables, propios del campo de la salud, tales como:
 - guías clínicas, 
 - protocolos de bioseguridad, 
